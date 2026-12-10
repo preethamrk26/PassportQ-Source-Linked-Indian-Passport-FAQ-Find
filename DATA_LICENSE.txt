@@ -1,0 +1,7 @@
+The original PassportQ question-and-answer compilation is offered under the
+Creative Commons Attribution 4.0 International license (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+This license applies to the project's original compilation and paraphrased
+examples. Linked government webpages remain their own sources. Check the
+source terms before reusing material from those pages.
